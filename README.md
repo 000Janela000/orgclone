@@ -7,14 +7,7 @@ Works on Linux, macOS, and Windows.
 
 **npm (Node.js users)**
 ```bash
-npm install -g orgclone
-```
-
-**pip (Python users)**
-```bash
-pip install orgclone
-# or
-pipx install orgclone
+npm install -g @cj-ways/orgclone
 ```
 
 **Go users**
